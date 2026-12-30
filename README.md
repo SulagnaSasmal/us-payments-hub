@@ -6,7 +6,7 @@
 
 ## About This Project
 
-This is a fully authored, enterprise-grade documentation site covering the five major US payment rails used by financial institutions. It demonstrates documentation architecture for regulated financial systems — written for an internal operations and compliance audience.
+This is a fully authored, enterprise-grade documentation site covering the six major US payment rails used by financial institutions. It demonstrates documentation architecture for regulated financial systems — written for an internal operations and compliance audience.
 
 **Documentation style:** Enterprise HTML documentation (MadCap Flare-inspired structure, rendered as a static HTML site)
 **Audience:** Bank operations staff, compliance teams, settlement analysts
