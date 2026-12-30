@@ -60,7 +60,7 @@ Hosted on GitHub Pages: [View Live →](https://sulagnasasmal.github.io/us-payme
 **Sulagna Sasmal**
 Documentation Engineer and Information Architect
 20 years in enterprise software documentation, mostly in fintech and financial compliance
-[Portfolio](https://sulagnasasmal.github.io/sulagnasasmal-site/) · [GitHub](https://github.com/SulagnaSasmal) · [DocCraft AI](https://doccraft-ten.vercel.app/)
+[Portfolio](https://sulagnasasmal.com/) · [GitHub](https://github.com/SulagnaSasmal) · [DocCraft AI](https://doccraft-ten.vercel.app/)
 
 ---
 
