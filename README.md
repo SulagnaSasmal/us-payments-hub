@@ -1,6 +1,6 @@
 # US Payments Hub — Operations & Compliance Reference
 
-**A documentation portfolio project by Sulagna Sasmal — Senior Technical Writer | Documentation Architect**
+**A documentation portfolio project by Sulagna Sasmal — Documentation Engineer and Information Architect**
 
 ---
 
@@ -58,8 +58,8 @@ Hosted on GitHub Pages: [View Live →](https://sulagnasasmal.github.io/us-payme
 ## Author
 
 **Sulagna Sasmal**
-Senior Specialist Technical Writer | Documentation Architect
-19+ years in FinTech, enterprise SaaS, and financial systems documentation
+Documentation Engineer and Information Architect
+20 years in enterprise software documentation, mostly in fintech and financial compliance
 [Portfolio](https://sulagnasasmal.github.io/sulagnasasmal-site/) · [GitHub](https://github.com/SulagnaSasmal) · [DocCraft AI](https://doccraft-ten.vercel.app/)
 
 ---
